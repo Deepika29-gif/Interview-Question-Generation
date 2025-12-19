@@ -1,0 +1,4 @@
+node_modules/
+questionSets.json
+.env
+*.log
