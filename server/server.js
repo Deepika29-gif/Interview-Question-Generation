@@ -13,7 +13,7 @@ app.use(express.json());
 
 // Initialize OpenAI
 const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY || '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'
+  apiKey: process.env.OPENAI_API_KEY || ''
 });
 
 // Storage file path
